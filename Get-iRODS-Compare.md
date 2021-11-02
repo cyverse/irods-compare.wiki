@@ -1,6 +1,5 @@
-# iRODS-Compare
-`iRODS-Compare` is a command-line tool that compares data between local disks and iRODS (CyVerse DataStore).
-It checks files out of sync using MD5 checksum and file size.
+# Get iRODS-Compare
+You can get pre-built `iRODS-Compare` binaries or build by yourself.
 
 ## Download pre-built binaries
 `iRODS-Compare` can run on any OSes. We provide pre-built binaries for some OSes. If you cannot find one for your OS, you can build it from source code by yourself. In this case, please refer *Build from source* section.
